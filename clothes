@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What to Wear</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f0f0f0; margin: 0; padding: 20px; }
+        h1 { text-align: center; color: #333; }
+        .container { max-width: 600px; margin: auto; background: white; border-radius: 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); }
+        button { display: block; width: 100%; padding: 10px; margin-top: 20px; font-size: 18px; background-color: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>What to Wear Today?</h1>
+        <p>Let us suggest an outfit for you based on the weather!</p>
+        <button onclick="suggestOutfit()">Suggest Outfit</button>
+        <p id="outfitSuggestion" style="margin-top: 20px; font-weight: bold;"></p>
+    </div>
+
+    <script>
+        function suggestOutfit() {
+            const outfits = [
+                'A sunny dress with sandals',
+                'A t-shirt and shorts',
+                'Jeans with a casual shirt',
+                'A warm sweater and boots',
+                'A rain jacket and umbrella',
+                'Layers for chilly weather',
+            ];
+            const randomOutfit = outfits[Math.floor(Math.random() * outfits.length)];
+            document.getElementById('outfitSuggestion').innerText = `How about: ${randomOutfit}`;
+        }
+    </script>
+</body>
+</html>
